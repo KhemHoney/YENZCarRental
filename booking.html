@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Booking</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<script src="assets/js/script.js"></script>
+
+<body>
+
+<h2>Book a Car</h2>
+
+<form id="bookingForm">
+    <label>Select Car:</label><br>
+    <select id="car">
+    <option value="1500">Toyota Vios</option>
+    <option value="1800" disabled>Honda City (Under Maintenance)</option>
+</select>
+
+
+    <label>Pick-up Date:</label><br>
+    <input type="date" id="pickup" required><br><br>
+
+    <label>Return Date:</label><br>
+    <input type="date" id="return" required><br><br>
+
+    <p>Total Price: <strong id="totalPrice">₱0</strong></p>
+
+    <button type="submit">Confirm Booking</button>
+</form>
+
+</body>
+</html>
